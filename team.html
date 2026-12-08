@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Профиль команды RSTV — статистика, состав и история матчей.">
+    <title>Профиль команды — RSTV</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/team-profile.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header-content">
+        <a class="logo" href="index.html">RS<span>TV</span></a>
+        <nav class="navigation">
+            <a href="index.html#news">Новости</a>
+            <a href="matches.html">Матчи</a>
+            <a class="active" href="ranking.html">Рейтинг</a>
+            <a href="tournaments.html">Турниры</a>
+        </nav>
+        <button aria-expanded="false" aria-label="Открыть меню" class="menu-button" id="menuButton">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main class="team-profile-page">
+    <section class="team-profile-hero">
+        <div class="container">
+            <a class="team-profile-back" href="ranking.html">← НАЗАД К РЕЙТИНГУ</a>
+            <div id="teamProfileHero" class="team-profile-hero-content">
+                <div class="team-profile-loading">ЗАГРУЖАЕМ ПРОФИЛЬ КОМАНДЫ...</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section team-profile-content">
+        <div class="container">
+            <div id="teamProfileStats" class="team-profile-stats"></div>
+            <div class="team-profile-columns">
+                <section class="team-profile-panel">
+                    <div class="team-profile-section-heading">
+                        <span class="section-label">ACTIVE ROSTER</span>
+                        <h2>Основной состав</h2>
+                    </div>
+                    <div id="mainRoster" class="team-roster-list">
+                        <div class="team-profile-loading">Загрузка...</div>
+                    </div>
+                </section>
+                <section class="team-profile-panel">
+                    <div class="team-profile-section-heading">
+                        <span class="section-label">RESERVE ROSTER</span>
+                        <h2>Запасной состав</h2>
+                    </div>
+                    <div id="reserveRoster" class="team-roster-list">
+                        <div class="team-profile-loading">Загрузка...</div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="team-profile-panel team-history-panel">
+                <div class="team-profile-section-heading">
+                    <span class="section-label">MATCH HISTORY</span>
+                    <h2>История матчей</h2>
+                </div>
+                <div id="teamMatchHistory" class="team-match-history">
+                    <div class="team-profile-loading">Загрузка матчей...</div>
+                </div>
+            </section>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <a class="logo" href="index.html">RS<span>TV</span></a>
+        <p>RE:STRIKE Television &amp; Media</p>
+        <span class="copyright">© 2026 RSTV. All rights reserved.</span>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/team-profile.js"></script>
+<script src="js/script.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>

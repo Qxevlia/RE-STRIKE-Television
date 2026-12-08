@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta content="RSTV — матчи RE:STRIKE. Результаты, расписание и история матчей." name="description"/>
+    <title>Матчи — RSTV</title>
+
+    <link href="css/style.css" rel="stylesheet"/>
+    <link href="css/matches.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                RS<span>TV</span>
+            </a>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html#news">Новости</a>
+                <a class="active" href="matches.html">Матчи</a>
+                <a href="ranking.html">Рейтинг</a>
+                <a href="tournaments.html">Турниры</a>
+            </nav>
+
+            <button aria-label="Открыть меню" class="menu-button" id="menuButton">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="matches-page">
+
+        <!-- HERO -->
+        <section class="matches-hero">
+            <div class="container">
+                <div class="matches-hero-content">
+                    <span class="matches-overline">RSTV / COMPETITION</span>
+
+                    <h1>MATCHES</h1>
+
+                    <p>
+                        Результаты встреч, предстоящие матчи
+                        и история противостояний команд RE:STRIKE.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MATCHES -->
+        <section class="matches-section">
+            <div class="container">
+
+                <div class="matches-section-header">
+                    <div>
+                        <span class="matches-section-label">MATCH CENTER</span>
+                        <h2>Все матчи</h2>
+                    </div>
+
+                    <span class="matches-count" id="matchesCount">
+                        3 МАТЧА
+                    </span>
+                </div>
+
+                <!-- FILTERS -->
+                <div class="matches-toolbar">
+                    <div class="matches-filters">
+                        <button class="match-filter active" data-filter="all">
+                            Все
+                        </button>
+
+                        <button class="match-filter" data-filter="upcoming">
+                            Предстоящие
+                        </button>
+
+                        <button class="match-filter" data-filter="finished">
+                            Завершённые
+                        </button>
+                    </div>
+
+                    <div class="matches-search">
+                        <span class="search-icon">⌕</span>
+
+                        <input
+                            autocomplete="off"
+                            id="matchesSearch"
+                            placeholder="Поиск команды..."
+                            type="text"
+                        />
+                    </div>
+                </div>
+
+                <!-- MATCH LIST -->
+                <div class="matches-list" id="matchesList">
+                    <p class="rstv-loading">Загружаем матчи...</p>
+                </div>
+
+                <!-- EMPTY STATE -->
+                <div class="matches-empty" hidden id="matchesEmpty">
+                    <span>0</span>
+                    <h3>Матчи не найдены</h3>
+                    <p>Попробуйте изменить фильтр или поисковый запрос.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a class="logo" href="index.html">
+                RS<span>TV</span>
+            </a>
+
+            <p>RE:STRIKE Television &amp; Media</p>
+
+            <span class="copyright">
+                © 2026 RSTV. All rights reserved.
+            </span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/public-data.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/snow.js"></script>
+
+</body>
+</html>

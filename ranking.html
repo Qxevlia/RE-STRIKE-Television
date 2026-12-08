@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="RSTV — полный рейтинг команд RE:STRIKE по системе RCP." name="description"/>
+<title>Рейтинг команд — RSTV</title>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/ranking.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+<div class="container header-content">
+<a class="logo" href="index.html">
+                RS<span>TV</span>
+</a>
+<nav class="navigation">
+<a href="index.html#news">Новости</a>
+<a href="matches.html">Матчи</a>
+<a class="active" href="ranking.html">Рейтинг</a>
+<a href="tournaments.html">Турниры</a>
+</nav>
+<button aria-expanded="false" aria-label="Открыть меню" class="menu-button" id="menuButton">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</header>
+<main class="ranking-page">
+<section class="ranking-hero">
+<div class="container">
+<div class="ranking-hero-content">
+<div>
+<span class="section-label">RSTV · SEASON 01</span>
+<h1>
+                            TEAM
+                            <span>RANKING</span>
+</h1>
+<p>
+                            Следи за положением команд, сравнивай результаты
+                            и наблюдай за изменениями рейтинга RCP.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="section ranking-main-section">
+<div class="container">
+<div class="section-header ranking-section-heading">
+<div>
+<span class="section-label">LEADERBOARD</span>
+<h2>Лучшие команды</h2>
+</div>
+<span class="ranking-season-badge">
+<span></span>
+                        SEASON 01
+                    </span>
+</div>
+<div class="ranking-podium" id="rankingPodium"><p class="rstv-loading">Загружаем рейтинг...</p></div>
+<div class="ranking-table-section">
+<div class="ranking-table-heading">
+<div>
+<span class="section-label">CLASSIFICATION</span>
+<h2>Полный рейтинг</h2>
+</div>
+<span class="ranking-table-count" id="rankingTableCount">
+                            10 КОМАНД
+                        </span>
+</div>
+<div class="ranking-tools">
+<div class="ranking-search">
+<span aria-hidden="true">⌕</span>
+<input aria-label="Поиск команды" autocomplete="off" id="rankingSearch" placeholder="Поиск команды..." type="search"/>
+</div>
+</div>
+<div class="ranking-table-wrap">
+<table class="ranking-table">
+<thead>
+<tr>
+<th class="rank-col">#</th>
+<th>КОМАНДА</th>
+<th>RCP</th>
+<th>W</th>
+<th>L</th>
+<th class="winrate-col">WIN RATE</th>
+</tr>
+</thead>
+<tbody id="rankingTableBody"><tr><td colspan="6">Загружаем рейтинг...</td></tr></tbody>
+</table>
+<div class="ranking-no-results" hidden="" id="rankingNoResults">
+<div class="ranking-no-results-icon">?</div>
+<h3>Команда не найдена</h3>
+<p>Попробуй изменить поисковый запрос.</p>
+</div>
+</div>
+<div class="ranking-table-footer">
+<span>RCP — TEAM RATING POINTS</span>
+<span id="rankingResultsLabel">Показано 10 из 10 команд</span>
+</div>
+</div>
+<div class="ranking-info-panel">
+<div class="ranking-info-icon">R</div>
+<div>
+<h3>Система рейтинга RCP</h3>
+<p>
+                            Каждая команда начинает с 1000 RCP.
+                            Очки начисляются или снимаются после завершения
+                            официальных матчей RSTV в зависимости от разницы
+                            раундов.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer-content">
+<a class="logo" href="index.html">
+                RS<span>TV</span>
+</a>
+<p>RE:STRIKE Television &amp; Media</p>
+<span class="copyright">
+                © 2026 RSTV. All rights reserved.
+            </span>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase.js"></script><script src="js/public-data.js"></script><script src="js/script.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>

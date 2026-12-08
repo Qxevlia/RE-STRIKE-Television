@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="RSTV — RE:STRIKE Television. Новости, матчи, команды и турниры." name="description"/>
+<title>RSTV — RE:STRIKE Television</title>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+<div class="container header-content">
+<a aria-label="RSTV" class="logo" href="index.html" id="rstv-secret-admin-trigger">
+                RS<span>TV</span>
+</a>
+<nav class="navigation">
+<a href="#news">Новости</a>
+<a href="matches.html">Матчи</a>
+<a href="ranking.html">Рейтинг</a>
+<a href="tournaments.html">Турниры</a>
+</nav>
+<div class="snow-control">
+<button aria-checked="true" aria-label="Снегопад" class="snow-switch" id="snowToggleButton" role="switch" title="Отключить снег" type="button">
+<span aria-hidden="true" class="snowflake-icon">❄</span>
+<span class="snow-switch-knob"></span>
+</button>
+</div>
+<button aria-expanded="false" aria-label="Открыть меню" class="menu-button" id="menuButton">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</header>
+<main>
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+<div class="hero-label">
+<span class="status-dot"></span>
+                        RE:STRIKE Television
+                    </div>
+<h1>
+                        THE HOME OF
+                        <span>RE:STRIKE</span>
+</h1>
+<p>
+                        Следи за матчами, изучай рейтинги команд
+                        и узнавай последние новости RE:STRIKE
+                        вместе с RSTV.
+                    </p>
+<div class="hero-buttons">
+<a class="button button-outline" href="ranking.html">
+                            Рейтинг команд
+                        </a>
+<a class="button button-outline" href="matches.html">
+                            Последние матчи
+                        </a>
+</div>
+</div>
+<div class="hero-decoration">
+<span>RSTV</span>
+</div>
+</div>
+</section>
+<!-- NEWS -->
+<section class="section" id="news">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-label">UPDATES</span>
+<h2>Последние новости</h2>
+</div>
+<div class="news-actions">
+<a class="section-link" href="#">
+                            Все новости →
+                        </a>
+</div>
+</div>
+<div class="news-slider" id="newsSlider">
+<div class="news-grid" id="newsTrack"><p class="rstv-loading">Загружаем новости...</p></div>
+</div>
+<!-- NEWS SLIDER CONTROLS -->
+<div class="news-controls" id="newsControls">
+<div class="news-arrows">
+<button aria-label="Предыдущие новости" class="news-arrow" id="newsPrev" type="button">
+                            ←
+                        </button>
+<button aria-label="Следующие новости" class="news-arrow" id="newsNext" type="button">
+                            →
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- MATCHES -->
+<section class="section section-dark" id="matches">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-label">RESULTS</span>
+<h2>Последние матчи</h2>
+</div>
+<a class="section-link" href="matches.html">
+                        Все матчи →
+                    </a>
+</div>
+<div class="matches-list" id="latestMatches"><p class="rstv-loading">Загружаем матчи...</p></div>
+</div>
+</section> <!-- TOP TEAMS -->
+<section class="section" id="ranking">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-label">RANKING</span>
+<h2>Топ команд</h2>
+</div>
+<a class="section-link" href="ranking.html">
+                        Полный рейтинг →
+                    </a>
+</div>
+<div class="ranking-panel">
+<div class="ranking-panel-header">
+<div class="ranking-season">
+<span class="ranking-season-label">CURRENT SEASON</span>
+<h3>SEASON 01</h3>
+</div>
+<span class="ranking-panel-status">
+<span class="ranking-live-dot"></span>
+                            TEAM RANKING
+                        </span>
+</div>
+<div class="ranking-list" id="topTeamsList"><p class="rstv-loading">Загружаем рейтинг...</p></div>
+<div class="ranking-footer">
+<button aria-controls="topTeamsList" aria-expanded="false" class="ranking-toggle" id="rankingToggle" type="button">
+                            ПОКАЗАТЬ ЕЩЁ
+                            <span aria-hidden="true">↓</span>
+</button>
+</div>
+<div class="ranking-panel-caption">
+<span class="ranking-caption-line"></span>
+<p>RCP — TEAM RATING POINTS</p>
+<span class="ranking-caption-line"></span>
+</div>
+</div>
+
+</div>
+</section> <!-- TOURNAMENTS -->
+<section class="section section-dark" id="tournaments">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-label">COMPETITIONS</span>
+<h2>Турниры</h2>
+</div>
+<a class="section-link" href="tournaments.html">
+                        Все турниры →
+                    </a>
+</div>
+<div class="featured-tournament"><p class="rstv-loading">Загружаем турниры...</p></div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container footer-content">
+<a class="logo" href="index.html">
+                RS<span>TV</span>
+</a>
+<p>RE:STRIKE Television &amp; Media</p>
+<span class="copyright">
+                © 2026 RSTV. All rights reserved.
+            </span>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase.js"></script><script src="js/public-data.js"></script><script src="js/script.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>

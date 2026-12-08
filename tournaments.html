@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="RSTV — турниры RE:STRIKE. Актуальные, предстоящие и завершённые соревнования." name="description"/>
+<title>Турниры — RSTV</title>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/tournaments.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+<div class="container header-content">
+<a class="logo" href="index.html">
+                RS<span>TV</span>
+</a>
+<nav class="navigation">
+<a href="index.html#news">Новости</a>
+<a href="matches.html">Матчи</a>
+<a href="ranking.html">Рейтинг</a>
+<a class="active" href="tournaments.html">Турниры</a>
+</nav>
+<button aria-expanded="false" aria-label="Открыть меню" class="menu-button" id="menuButton">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</header>
+<main class="tournaments-page">
+<!-- HERO -->
+<section class="tournaments-hero">
+<div class="container">
+<div class="tournaments-hero-content">
+<span class="section-label">RSTV COMPETITION</span>
+<h1>TOURNAMENTS</h1>
+<p>
+                        Следи за турнирами RSTV, участвуй в соревнованиях
+                        и узнавай результаты лучших команд.
+                    </p>
+</div>
+</div>
+</section>
+<!-- TOURNAMENTS -->
+<section class="tournaments-section">
+<div class="container">
+<div class="tournaments-heading">
+<div>
+<span class="section-label">COMPETITION CENTER</span>
+<h2>Все турниры</h2>
+</div>
+<span class="tournaments-total">03 ТУРНИРА</span>
+</div>
+<!-- FILTERS -->
+<div class="tournaments-filters">
+<button class="tournament-filter active" data-filter="all">
+                        Все
+                    </button>
+<button class="tournament-filter" data-filter="upcoming">
+                        Предстоящие
+                    </button>
+<button class="tournament-filter" data-filter="active">
+                        Активные
+                    </button>
+<button class="tournament-filter" data-filter="finished">
+                        Завершённые
+                    </button>
+</div>
+<!-- LIST -->
+<div class="tournaments-grid" id="tournamentsGrid"><p class="rstv-loading">Загружаем турниры...</p></div>
+<!-- EMPTY STATE -->
+<div class="tournaments-empty" hidden="" id="tournamentsEmpty">
+<div class="tournaments-empty-icon">!</div>
+<h3>Турниры не найдены</h3>
+<p>В этой категории пока нет турниров.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container footer-content">
+<a class="logo" href="index.html">
+                RS<span>TV</span>
+</a>
+<p>RE:STRIKE Television &amp; Media</p>
+<span class="copyright">
+                © 2026 RSTV. All rights reserved.
+            </span>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase.js"></script><script src="js/public-data.js"></script><script src="js/script.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>
